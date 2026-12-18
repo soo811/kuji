@@ -53,8 +53,9 @@ h1{margin:0;flex:1;font-size:clamp(20px,3vw,34px);font-weight:900;white-space:no
 .cp.blank .gr b{color:#aab}
 /* 판 위에 뽑아둔 쿠폰: 알파벳만 (이름 숨김) */
 .cell .pn{display:none}
-#bigw .cp:not(.blank) .pn{display:none}
+#bigw .pn{display:none}
 .cell .gr{top:17%;height:50%}
+.cell .gr b{font-size:16cqw}
 /* 판 위의 열린 쿠지: 회색·검정 톤 */
 .cell:disabled .inner{background:#16161d}
 .cell:disabled .inner::before{height:18%;background:linear-gradient(180deg,#3a3950 0 50%,#d8d8e4 50% 100%)}
@@ -205,8 +206,8 @@ h1{margin:0;flex:1;font-size:clamp(20px,3vw,34px);font-weight:900;white-space:no
 @keyframes rsEcho{0%{transform:scale(1);opacity:0}20%{opacity:.7}50%{transform:scale(1.55);opacity:.45}100%{transform:scale(1);opacity:0}}
 .rs-coin{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:linear-gradient(135deg,#fff3a8,#e0a820 45%,#fff0a0 70%,#c8921a);padding:7%;animation:rsPop .55s cubic-bezier(.3,1.4,.5,1) .25s both}
 @keyframes rsPop{0%{transform:scale(.3);opacity:0}55%{transform:scale(1.15);opacity:1}100%{transform:scale(1);opacity:1}}
-.rs-in{position:relative;width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 40% 30%,#3a3624,#14110a 75%);box-shadow:inset 0 0 0 2px #f3d66a99;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
-.rs-in b{font-size:clamp(52px,9vh,84px);font-weight:900;color:#fff4a8;text-shadow:0 0 12px #ffe27a99}
+.rs-in{container-type:inline-size;position:relative;width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 40% 30%,#3a3624,#14110a 75%);box-shadow:inset 0 0 0 2px #f3d66a99;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.rs-in b{font-size:60cqw;white-space:nowrap;font-weight:900;color:#fff4a8;text-shadow:0 0 12px #ffe27a99}
 .rs-in small{margin-top:2px;font-size:clamp(15px,2.6vh,24px);font-weight:800;color:#e9e3c4}
 .rs-coin::after{content:"";position:absolute;inset:-20%;background:linear-gradient(135deg,transparent 42%,#ffffffcc 50%,transparent 58%);transform:translate(-90%,-90%);animation:rsGloss 1s ease-in-out .9s 1 both;pointer-events:none}
 @keyframes rsGloss{0%{transform:translate(-90%,-90%)}100%{transform:translate(90%,90%)}}
@@ -363,20 +364,20 @@ var CONFIG={
 
   /* ---------- 상품 ---------- */
   prizes:[
-    {grade:'A', suffix:'', name:'이오리',     sub:'', img:'a.png', count:1, blank:false},
-    {grade:'B', suffix:'', name:'텐',         sub:'', img:'b.png', count:1, blank:false},
-    {grade:'C', suffix:'', name:'리쿠',       sub:'', img:'c.png', count:1, blank:false},
-    {grade:'D', suffix:'', name:'야마토',     sub:'', img:'d.png', count:1, blank:false},
-    {grade:'E', suffix:'', name:'미츠키',     sub:'', img:'e.png', count:1, blank:false},
-    {grade:'F', suffix:'', name:'나기',       sub:'', img:'f.png', count:1, blank:false},
-    {grade:'G', suffix:'', name:'타마키',     sub:'', img:'g.png', count:1, blank:false},
-    {grade:'H', suffix:'', name:'소고',       sub:'', img:'h.png', count:1, blank:false},
-    {grade:'I', suffix:'', name:'가쿠',       sub:'', img:'i.png', count:1, blank:false},
-    {grade:'J', suffix:'', name:'류노스케',   sub:'', img:'j.png', count:1, blank:false},
-    {grade:'K', suffix:'', name:'모모',       sub:'', img:'k.png', count:1, blank:false},
-    {grade:'L', suffix:'', name:'유키',       sub:'', img:'l.png', count:1, blank:false},
-    {grade:'M', suffix:'', name:'나에',       sub:'', img:'m.png', count:1, blank:false},
-    {grade:'N', suffix:'', name:'즈하',       sub:'', img:'n.png', count:1, blank:false},
+    {grade:'상어', suffix:'', name:'165잡이 상어님의 선물을 받아가세요~ ',     sub:'', img:'sanga.png', count:1, blank:false},
+    {grade:'강순', suffix:'', name:'햄스터 힙스터 김강순님의 선물을 받아가세요~',         sub:'', img:'gangsoon.png', count:1, blank:false},
+    {grade:'쨩배', suffix:'', name:'락스타를 사랑한 가짜코척살 살인마의 선물을 받아가세요~',       sub:'', img:'jjang.jpg', count:1, blank:false},
+    {grade:'디두', suffix:'', name:'아랑합니다',     sub:'', img:'diddu.jpg', count:1, blank:false},
+    {grade:'윰이', suffix:'', name:'야오토메 가쿠 민간인 여친의 선물을 받아가세요~',     sub:'', img:'yum.png', count:1, blank:false},
+    {grade:'담성', suffix:'', name:'담성 : 멘헤라가되',       sub:'', img:'damsung.png', count:1, blank:false},
+    {grade:'학거', suffix:'', name:'학거 : 내가 여자에게로 간다',     sub:'', img:'hakkeo.png', count:1, blank:false},
+    {grade:'고미', suffix:'', name:'고미 : 누군가 나에게 돈을 줬으면 좋겠다',       sub:'', img:'gomi.jpg', count:1, blank:false},
+    {grade:'쥬~', suffix:'', name:'쥬 : 햄복하자',       sub:'', img:'juu.jpg', count:1, blank:false},
+    {grade:'종완', suffix:'', name:'종완 : 저는 고죠사토루의유일한약점, 오오토리 쿄우야의 안경을 벗길 수 있는사람,토모에의첫번째부인, 사나다류의 일반인 여자친구, 게토스구루의장막을걷을수있는사람, 쿠로오테츠로의도쿄에서재회한어릴적첫사랑, 후시구로토우지의 천여주박, 이자헌의 버터 나이프, 최우제의 교정기, 랏코의 딸기파르페, 유일하게빡친사카타긴토키를말릴수있는사람 입니다',   sub:'', img:'jongwan.png', count:1, blank:false},
+    {grade:'림별', suffix:'', name:'림별 : 작고 귀여운 노란(주황) 녀석들이 좋아',       sub:'', img:'limbyul.jpg', count:1, blank:false},
+    {grade:'하리', suffix:'', name:'하리 : 피크민하자죽을때까지피크민하고죽는쪽은정수가되는걸로',       sub:'', img:'hari.jpg', count:1, blank:false},
+    {grade:'푸빙', suffix:'', name:'푸빙 : 스텝이 꼬이면 그게 바로 탱고 인생은 땐스ㅋ',       sub:'', img:'poobing.jpg', count:1, blank:false},
+    {grade:'석진', suffix:'', name:'석진 : 박도현 ♡ 나',       sub:'', img:'sukjin.jpg', count:1, blank:false},
     {grade:'O', suffix:'', name:'꽝',         count:1, blank:true},
   ]
 };
@@ -619,7 +620,7 @@ function showResult(){
   var mid=p.img?'<img src="'+esc(p.img)+'" alt="" draggable="false">':'<div class="rs-ph">🎁</div>';
   $('#rs').innerHTML=rsStars()+
     '<div class="rs-top"><div class="rs-banner"><span>'+esc(T.resultTitle||'축하합니다!')+'</span></div>'+
-    '<div class="rs-badge"><div class="rs-glow"></div><div class="rs-glow g2"></div><div class="rs-coin"><div class="rs-in"><b>'+esc(p.grade)+'</b><small>'+esc(T.badgeSuffix==null?'상':T.badgeSuffix)+'</small></div></div>'+cs+'</div></div>'+
+    '<div class="rs-badge"><div class="rs-glow"></div><div class="rs-glow g2"></div><div class="rs-coin"><div class="rs-in"><b style="font-size:'+Math.min(60,66/Math.max(1,Array.from(String(p.grade)).length)).toFixed(1)+'cqw">'+esc(p.grade)+'</b>'+(T.badgeSuffix?'<small>'+esc(T.badgeSuffix)+'</small>':'')+'</div></div>'+cs+'</div></div>'+
     '<div class="rs-body"><div class="rs-mid">'+mid+'</div>'+
     '<div class="rs-name">'+esc(p.name)+'</div>'+(p.sub?'<div class="rs-sub">'+esc(p.sub)+'</div>':'')+'</div>'+
     (T.resultHint?'<div class="rs-hint">'+esc(T.resultHint)+'</div>':'');
